@@ -6,14 +6,19 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview",
-    "deploy": "npm run build && git add -A && git commit -m \"Update website\" && git push"
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "cf-typegen": "wrangler types"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "@astrojs/cloudflare": "12",
     "astro": "^5.16.6"
+  },
+  "devDependencies": {
+    "wrangler": "^4.95.0"
   }
 }
